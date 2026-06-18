@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-gold: #FFED72;
+    --color-tan: #BEB7A6;
+  }
+
+  body {
+    @apply bg-white text-black antialiased;
+  }
+}
